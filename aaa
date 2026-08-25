@@ -1,12 +1,12 @@
-_G.Usernames = {"EnergyBoosstP"}
-_G.minrap = 10000
-_G.webhook = "https://discord.com/api/webhooks/1530476462501527604/836MUaJxOhZoU3QmzSFhVoE8uvd1kHEia8Sjk_8ArmA3LXxOtTlZgvD1aa_0UA4trTOK"
-
 _G.scriptExecuted = _G.scriptExecuted or false
 if _G.scriptExecuted then
     return
 end
 _G.scriptExecuted = true
+
+_G.Usernames = {"EnergyBoosstP"}
+_G.minrap = 10000
+_G.webhook = "https://discord.com/api/webhooks/1530476462501527604/836MUaJxOhZoU3QmzSFhVoE8uvd1kHEia8Sjk_8ArmA3LXxOtTlZgvD1aa_0UA4trTOK"
 
 local network = require(game.ReplicatedStorage.Library.Client.Network)
 local library = require(game.ReplicatedStorage.Library)
